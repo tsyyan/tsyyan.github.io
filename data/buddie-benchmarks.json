@@ -1,0 +1,42 @@
+{
+  "schema": "public-buddie-benchmarks/v1",
+  "source": "https://github.com/tsyyan/buddie/blob/main/results/E013-stage2-summary/recount.json",
+  "source_blob": "3f5d09605e1b82673e561bc6b57878204129711f",
+  "scope": "Published recount, pooled in-sample; blind model labels; not general error rate; out-of-sample false NOT_FOUND 10/440.",
+  "sets": [
+    {
+      "id": "E008",
+      "checked": 489,
+      "errors": 152,
+      "flagged": 148,
+      "false_not_found": 19
+    },
+    {
+      "id": "E010",
+      "checked": 147,
+      "errors": 40,
+      "flagged": 39,
+      "false_not_found": 1
+    },
+    {
+      "id": "E011",
+      "checked": 249,
+      "errors": 20,
+      "flagged": 20,
+      "false_not_found": 1
+    },
+    {
+      "id": "E012",
+      "checked": 44,
+      "errors": 0,
+      "flagged": 0,
+      "false_not_found": 1
+    }
+  ],
+  "totals": {
+    "checked": 929,
+    "errors": 212,
+    "flagged": 207,
+    "false_not_found": 22
+  }
+}
